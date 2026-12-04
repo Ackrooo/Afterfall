@@ -1,3 +1,4 @@
+# Build the uploaded NeoForge source archive.
 name: Build Afterfall JAR
 
 on:
